@@ -257,3 +257,5 @@ mern-chat/
 ---
 
 *Built with ❤️ — ConnectSphere MERN Chat Platform*
+#   S m a r t C o n n e c t  
+ 
