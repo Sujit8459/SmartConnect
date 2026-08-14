@@ -1,4 +1,4 @@
-# 🌐 ConnectSphere — Production-Grade MERN Real-Time Chat Platform
+# 🌐 SmartConnect — Production-Grade MERN Real-Time Chat Platform
 
 A full-scale, production-ready MERN real-time communication platform with private one-to-one chats and an anonymous community system.
 
@@ -257,5 +257,6 @@ mern-chat/
 ---
 
 *Built with ❤️ — ConnectSphere MERN Chat Platform*
-#   S m a r t C o n n e c t  
+#   S m a r t C o n n e c t 
+ 
  
